@@ -1,0 +1,32 @@
+lean9-run check acquired after 0.0s
+PalomarSubmission ddcc35916cb3ba495cec18927839d9370e07e5b3
+Static and header diagnostics on a standalone checkout, not a registry run
+Submitted project tree without build products: 11665202 bytes
+LICENSE b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1 terms match Debian Apache-2.0 through the end of the terms
+Supported toolchain v4.36.0
+Local con-ron matches checker-revisions.json v4.37.0-rc2 ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de
+Source requirements {'schema_version': 1, 'module_required': True, 'maximum_lines': 10000, 'files_checked': 2740}
+Maximum Lean file length: 992 physical lines
+Challenge 992 lines 101294 bytes b573dafec2d7434fe2a3d2d9c063033a763d864bb9c45b2092083bbb542c20fa
+Lean --deps-json headers: 2740 Challenge imports: ['Mathlib'] Solution modules: 2737 outside Solution: 0
+Comparator configuration, declaration files and alignment agree: 156 targets, 173 definitions, 8 more aliases in Interface, 337 individual axiom queries
+Permitted axioms ['propext', 'Classical.choice', 'Quot.sound']
+Metadata SHA-256 55f40ce817d70226d535ebed1dbf86a53c4ea8f9fc1f4ec2e58fae420f10d362 description characters 1167
+Metadata NOT ready for submission. Outstanding validation errors:
+- formalization.yaml field project.authors must be a nonempty list
+- formalization.yaml field project.responsible_maintainers must be a nonempty list
+Mathlib v4.36.0 (local tag) and exact manifest closure
+leanprover-community/mathlib4 fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+leanprover-community/plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+leanprover-community/LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+leanprover-community/import-graph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+leanprover-community/ProofWidgets4 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+leanprover-community/aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+leanprover-community/quote4 ff055a2fcc835935e0ae607339b455a5f5896b4b
+leanprover-community/batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+leanprover/lean4-cli 50810f72af7618bee62fe9800dc26e806c188703
+Direct lean --src-deps inputs checked against local pins {'source_count': 2, 'dependencies': [{'repository': 'leanprover-community/mathlib4', 'provenance': 'allowlisted'}], 'untrusted_sources': [], 'trust_level': 'high'}
+2751 files identical to the clean build (excludes metadata, documentation and logs)
+Shared SHA-256 f754351e209fdd4163df7e9cc0960d4a158ddbf93c3c78c6ab8aedbb287e7407
+With metadata at clean build bc37164f766d1c4c5562c3ff9fe793ed3c64407876fd4a1c3fcb1f63bc3e4b8c
+With revised abstract and provenance b79152fcab5880076a32ec00372f84d06bef65bf3da2aba093db9e18031b97d0

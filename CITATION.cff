@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization, please cite it using these metadata."
+title: "Interacting-Electron RKKY Néel Order and Thermal Phase Boundaries in a Half-Filled π-Flux Kondo–Hubbard Lattice (Lean 4 Formalization)"
+type: software
+authors:
+  - family-names: Misaki
+    given-names: Kou
+    affiliation: "Sakana AI"
+    orcid: "https://orcid.org/0009-0002-7439-7066"
+repository-code: "https://github.com/takkyu2/kondo-fixed-u-lean"
+license: Apache-2.0
+keywords:
+  - Lean 4
+  - Mathlib
+  - formal verification
+  - Kondo lattice
+  - Kondo-Hubbard model
+  - RKKY interaction
+  - Néel order
+  - thermal phase boundary
+  - ensemble equivalence
+  - reflection positivity
+  - Gaussian domination
+  - quantum statistical mechanics
+  - thermodynamic limit
