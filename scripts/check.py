@@ -144,7 +144,7 @@ def metadata():
         meta["version"] == "v0.4"
         and project["license"] == "Apache-2.0"
         and project["authors"] == [PERSON]
-        and project["responsible_maintainers"] == [PERSON["name"]]
+        and project["responsible_maintainers"] == [PERSON]
         and 0 < len(project["name"]) <= 300
         and 0 < len(project["description"]) <= 10000,
         "Unexpected project metadata",

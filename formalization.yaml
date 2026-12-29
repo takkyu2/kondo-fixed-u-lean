@@ -11,7 +11,11 @@
       }
     ],
     "responsible_maintainers": [
-      "Kou Misaki"
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
     ],
     "license": "Apache-2.0"
   },
